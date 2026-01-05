@@ -1,0 +1,70 @@
+# Dependencias
+/node_modules
+/.pnp
+.pnp.js
+
+# Producción
+/dist
+/build
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Variables de entorno
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Cache
+.cache
+.parcel-cache
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Sistema
+.DS_Store
+*.pem
+
+# Testing
+/coverage
+/.nyc_output
+
+# TypeScript
+*.tsbuildinfo
+
+# NestJS específico
+*.log
+logs/
+.nest
+
+# Paquetes de sistema operativo
+*.tgz
+
+# pnpm
+pnpm-lock.yaml
+
+# Configuraciones de entorno de desarrollo
+.vscode/settings.json
+
+# Database (si usas SQLite o similar)
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporal
+tmp/
+temp/

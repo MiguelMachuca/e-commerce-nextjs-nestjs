@@ -1,0 +1,53 @@
+# Dependencias
+/node_modules
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# Pruebas
+/coverage
+/.nyc_output
+
+# Entorno de desarrollo
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Builds y producción
+/.next/
+/out/
+.next/
+build/
+dist/
+
+# Archivos de sistema
+.DS_Store
+*.pem
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Configuración de depuración
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misceláneo
+.sass-cache/
+*.tsbuildinfo
+.nextflow/
+temp/
+tmp/
+
+# Archivos específicos de Next.js
+standalone/
+.next/cache/
+.next/standalone/
+
+# TypeScript
+*.tsbuildinfo
